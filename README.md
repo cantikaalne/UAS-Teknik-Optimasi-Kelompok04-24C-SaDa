@@ -19,7 +19,7 @@
 ---
 
 ## 1. Deskripsi Singkat Permasalahan
-Repositori ini memuat kajian, verifikasi komputasional, dan pengembangan model ***Assignment Problem*** untuk meminimalkan total ongkos kirim layanan **JNE Trucking (JTR)** paket seberat **10 kg** pada enam kota besar di Indonesia (**Jakarta, Medan, Banjarmasin, Makassar, Denpasar, dan Jayapura**) berdasarkan data tarif situs resmi JNE bulan Oktober 2025 (mengacu pada artikel Khairani *et al.*, 2025).
+Repositori ini memuat kajian, verifikasi komputasional, dan pengembangan model ***Assignment Problem*** menggunakan Metode Hungarian untuk meminimalkan total ongkos kirim layanan **JNE Trucking (JTR)** paket seberat **10 kg** pada enam kota besar di Indonesia (**Jakarta, Medan, Banjarmasin, Makassar, Denpasar, dan Jayapura**) berdasarkan data tarif situs resmi JNE bulan Oktober 2025 (mengacu pada artikel Khairani *et al.*, 2025).
 
 Permasalahan dimodelkan sebagai matriks biaya persegi seimbang berukuran 6 × 6 dengan aturan penugasan satu-ke-satu (*one-to-one*), di mana setiap kota asal hanya melayani tepat satu kota tujuan dan setiap kota tujuan hanya menerima kiriman dari tepat satu kota asal. Penyelesaian dilakukan melalui perhitungan manual Metode Hungarian, perbandingan dengan LINDO (hasil artikel), serta implementasi Python (`scipy.optimize.linear_sum_assignment`) pada dua skenario:
 1. **Skenario 1 (Replikasi Model Artikel):** Mengizinkan pengiriman ke kota yang sama (rute intra-kota, <i>i</i> = <i>j</i>) untuk memverifikasi kesesuaian solusi manual Metode Hungarian dan LINDO.
